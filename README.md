@@ -56,6 +56,5 @@ saci-control-unit-verilog/
 │   ├── ccsaida_moore.dig           # Moore output schematic
 │   ├── ccsaida_mealy.dig           # Mealy output schematic
 │   └── meControleSACI.dig          # Full FSM integration with reg3
-└── docs/
-    └── Maquina_de_Controle_SACI.pdf # Final presentation slides
+Maquina_de_Controle_SACI.pdf # Final presentation slides
 
