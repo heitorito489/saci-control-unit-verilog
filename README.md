@@ -39,6 +39,12 @@ The control unit is partitioned into four modules:
 2. **Schematic Simulation:** All four modules built, annotated 1-to-1 with their corresponding Verilog lines, and debugged in the **Digital** logic simulator.
 3. **Platform Validation:** Integrated into the SACI processor top-level and verified on the **Pitanga S-Board**.
 
+## Viewing the `.dig` Schematics
+
+The files inside `digital/` are native to **[Digital](https://github.com/hneemann/digital)**, an open-source digital logic designer and circuit simulator created by Helmut Neemann (requires Java / JRE 8+). GitHub displays `.dig` files as raw XML; to view, interact with, or simulate the schematics, download the files and open them locally in Digital.
+
+*(Quick visual previews of all four schematics are already available in the presentation PDF inside `docs/`.)*
+
 ## Repository Structure
 
 ```text
@@ -52,3 +58,4 @@ saci-control-unit-verilog/
 │   └── meControleSACI.dig          # Full FSM integration with reg3
 └── docs/
     └── Maquina_de_Controle_SACI.pdf # Final presentation slides
+
