@@ -47,7 +47,7 @@ The files inside `digital/` are native to **[Digital](https://github.com/hneeman
 
 ## Repository Structure
 
-```text
+`
 saci-control-unit-verilog/
 ├── rtl/
 │   └── meControleSACI.v            # Gate-level structural Verilog (4 FSM modules)
@@ -56,5 +56,10 @@ saci-control-unit-verilog/
 │   ├── ccsaida_moore.dig           # Moore output schematic
 │   ├── ccsaida_mealy.dig           # Mealy output schematic
 │   └── meControleSACI.dig          # Full FSM integration with reg3
-Maquina_de_Controle_SACI.pdf # Final presentation slides
+Maquina_de_Controle_SACI.pdf # Final presentation slides `
 
+## Credits & Copyright Notice
+
+The SACI microprocessor architecture, datapath modules (saci_pitanga, ula_pit, memoria_pit, reg8_pit, reg3, ffdrse, etc.), and Pitanga S-Board pinout are authored and copyrighted by Prof. Dr. André Reis (UFRGS / InPlace Design Automation).
+
+To respect the original copyright, the base datapath and board mapping files are not redistributed in this repository. Only the student-authored gate-level control unit (meControleSACI and its combinational submodules), Digital schematics, and presentation documentation are published here.
